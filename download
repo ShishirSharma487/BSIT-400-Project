@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+# Dataset is not redistributed; download it from Kaggle (see README)
+*.csv
